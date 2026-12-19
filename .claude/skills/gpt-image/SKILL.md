@@ -199,8 +199,6 @@ python scripts/edit_image.py --prompt "背景を透過にしたロゴ" --image .
 
 ### 使える機能（Azure での動作確認状況）
 
-| 機能 | 状態 |
-|------|------|
 2026-11-07 に Azure の実機（Sweden Central、Flare）で確認した結果です。
 
 | 機能 | 状態 |
